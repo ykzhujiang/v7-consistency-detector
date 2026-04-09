@@ -39,3 +39,14 @@ python detect.py --video path/to/video.mp4 --storyboard path/to/storyboard.md --
   "overall_score": 0.89
 }
 ```
+
+## 检测报告
+
+每次检测在 `reports/` 目录下生成详细报告，包含：
+- 实验 ID 关联
+- 5 维度独立评分 (0-10)
+- 每维度 good/bad 详细反馈
+- 截帧/证据
+- 改进建议
+
+详见 `reports/TEMPLATE.md`。
